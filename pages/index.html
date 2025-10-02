@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastrar Quarto</title>
+    <link rel="stylesheet" href="./../css/style.css">
+</head>
+<body>
+    <div id="header-container"></div>
+    <div id="caixa">
+    <div id="cadastro-container">
+        <h2>Cadastrar Quartos</h2>
+        <label for="numero">Número do Quarto</label>
+        <input type="text" id="numero" required>
+        <br><br>
+        <label for="camas">Número de Camas</label>
+        <input type="text" id="camas" required>
+        <br><br>
+        <label for="pessoas">Número de Pessoas</label>
+        <input type="text" id="pessoas" required>
+        <br><br>
+        <label for="banheiros">Número de Banheiros</label>
+        <input type="text" id="banheiros" required>
+        <br><br>
+        <label for="arcondicionado">Tem Ar-Condicionado?</label>
+        <select id="arcondicionado" required>
+            <option value="Sim">Sim</option>
+            <option value="Não">Não</option>
+        </select> 
+         <br><br>    
+        <label for="televisao">Tem Televisão?</label>
+        <select id="televisao" required>
+            <option value="Sim">Sim</option>
+            <option value="Não">Não</option>
+        </select>
+        <br><br>
+        <label for="banheira">Tem Banheira?</label>
+        <select id="banheira" required>
+            <option value="Sim">Sim</option>
+            <option value="Não">Não</option>
+        </select>
+        <label for="pet">Pode Pet?</label>
+        <select id="pet" required> 
+            <option value="Sim">Sim</option>
+            <option value="Não">Não</option>
+        </select>
+        <br><br>     
+        <label for="preco">Preço da Diária</label>
+        <input type="text" id="preco" required>             
+        <br><br>
+        <label for="cidade">Cidade</label>
+        <input type="text" id="cidade" required>
+        <br><br>
+        <label for="disponivel">O quarto está em disponível?</label>
+        <select id="disponivel" required>
+            <option value="Sim">Sim</option>
+            <option value="Não">Não</option>
+        </select>
+        <br><br>
+        <button id="btnEnviar">Cadastrar</button>
+
+    </div>
+    <script type="module" src="../js/script.js"></script>
+    </div>
+
+    <footer>
+        <table>
+            <tr>
+                <th>Sobre Nós</th>
+                <th>Explore</th>
+                <th>Contatos</th>
+            </tr>
+            <tr>
+                <td>Quem somos</td>
+                <td>Quartos e tarifas</td>
+                <td>Telefone</td>
+            </tr>
+            <tr>
+                <td>Nossa história</td>
+                <td>Galeria</td>
+                <td>WhatsApp</td>
+            </tr>
+            <tr>
+                <td>Políticas de Hospedagem</td>
+                <td>Promoções</td>
+                <td>Email</td>
+        </table>
+        <img src="./../css/Captura de tela 2025-10-01 203945.png" alt="Redes Sociais">
+    </footer>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", async function() {
+        const response = await fetch('../componentes/header.html');
+        const headerHTML = await response.text();
+        document.getElementById('header-container').innerHTML = headerHTML;
+    });
+    </script>
+</body>

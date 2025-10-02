@@ -1,0 +1,127 @@
+#caixa, #caixa-lista {
+    padding: 20px;
+    font-family: Arial, sans-serif;
+    align-items: center;
+    width: 300px;
+    border-radius: 5px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    margin: auto;
+    margin-top: 10px;
+    font-size: 16px;
+}
+
+#caixa-lista {
+    margin-bottom: 20px;
+}
+
+h2 {
+    text-align: center;
+    color: #000000;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+}
+
+#btnEnviar{
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+#btnEnviar, #btnCancelarEdicao, #btnSalvarEdicao, .btn-Editar, .btn-Excluir {
+    background-color: rgb(40, 26, 26);
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+footer{
+    background-color: rgb(95, 85, 72);
+    display: flex;
+    font-size: 15px;
+    font-weight: lighter;   
+    padding: 10px;
+    margin-top: 50px;
+    width: auto;
+    height: 150px;
+    position: relative;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+table{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: left;
+    padding: 20px;
+}
+
+table, th, td{
+    text-align: left;    
+    padding: 5px;
+}
+
+th:hover{
+    cursor: pointer;
+    color:#807463
+}
+
+#header-container{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: auto;
+    margin-bottom: 20px;
+    background-color: rgb(95, 85, 72);
+}
+
+h1{
+    line-height: 2px;;
+}
+ul{
+    align-items: left;
+}
+
+li, a{
+    list-style: none;
+    font-family: Arial, Helvetica, sans-serif;
+    display:initial;
+    padding-left: 30px;
+    margin-right: 0px;
+    margin-left: 20px;
+    text-decoration: none;
+    color: rgb(2, 2, 2);
+    font-size: 20px;    
+}
+
+#titulo2{
+    color: white;
+}
+
+a:hover {
+    color: rgb(255, 255, 255);
+}
+
+button:hover{
+    background-color: #807463;
+}
+
+#btnCancelarEdicao:hover, #btnSalvarEdicao:hover{
+    background-color: #807463;
+}
+
+#quarto-lista {
+    margin-top: 20px;
+}
+
+img{ 
+    width: 100px;
+    height: 25px;
+    margin-left: 10px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    border-radius: 5px;
+}
+

@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lista de Quartos</title>
+    <link rel="stylesheet" href="./../css/style.css">
+</head>
+<body>
+    <div id="header-container"></div>
+    <div id="caixa-lista">
+    <div id="listagem-container"> 
+        <h2>Lista de Quartos</h2>
+
+        <div id="listar-quartos"> 
+            <p> Carregando os quartos ...</p>
+        </div>
+
+    </div>
+
+    <div id="formulario-edicao" style="display: none;"> 
+        <h2>Editar Quarto</h2>
+        <label for="editar-numero">Número do Quarto: </label>
+        <input type="text" id="editar-numero">
+        <br><br>
+        <label for="editar-camas">Número de Camas: </label>
+        <input type="text" id="editar-camas">
+        <br><br>
+        <label for="editar-pessoas">Número de Pessoas: </label>
+        <input type="text" id="editar-pessoas">
+        <br><br>
+        <label for="editar-banheiros">Número de Banheiros: </label>
+        <input type="text" id="editar-banheiros">
+        <br><br>
+        <label for="editar-arcondicionado">Tem Ar-Condicionado? </label>
+        <select id="editar-arcondicionado">
+            <option value="sim">Sim</option>
+            <option value="nao">Não</option>
+        </select>        
+        <label for="editar-televisao">Tem Televisão? </label>
+        <select id="editar-televisao">
+            <option value="sim">Sim</option>
+            <option value="nao">Não</option>
+        </select>
+        <br><br>
+        <label for="editar-banheira">Tem Banheira? </label>
+        <select id="editar-banheira">
+            <option value="sim">Sim</option>
+            <option value="nao">Não</option>
+        </select>
+        <label for="editar-pet">Pode Pet? </label>
+        <select id="editar-pet"> 
+            <option value="sim">Sim</option>
+            <option value="nao">Não</option>
+        </select>
+        <br><br>     
+        <label for="editar-preco">Preço da Diária: </label>
+        <input type="text" id="editar-preco">             
+        <br><br>
+        <label for="editar-cidade">Cidade: </label>
+        <input type="text" id="editar-cidade">
+        <br><br>
+        <label for="editar-disponivel">O quarto está em disponível? </label>
+        <select id="editar-disponivel">
+            <option value="sim">Sim</option>
+            <option value="nao">Não</option>
+        </select>
+        <br><br>
+        <input type="hidden" id="editar-id">
+
+        <button id="btnSalvarEdicao"> Salvar Alterações </button>
+        <button id="btnCancelarEdicao"> Cancelar </button>
+        </div>
+    </div>
+    <script>
+        document.addEventListener("DOMContentLoaded", async function() {
+        const response = await fetch('../componentes/header.html');
+        const headerHTML = await response.text();
+        document.getElementById('header-container').innerHTML = headerHTML;
+    });
+    </script>
+
+    <script type="module" src="./../js/listarQuartos.js"></script>
+
+    <footer>
+        <table>
+            <tr>
+                <th>Sobre Nós</th>
+                <th>Explore</th>
+                <th>Contatos</th>
+            </tr>
+            <tr>
+                <td>Quem somos</td>
+                <td>Quartos e tarifas</td>
+                <td>Telefone</td>
+            </tr>
+            <tr>
+                <td>Nossa história</td>
+                <td>Galeria</td>
+                <td>WhatsApp</td>
+            </tr>
+            <tr>
+                <td>Políticas de Hospedagem</td>
+                <td>Promoções</td>
+                <td>Email</td>
+        </table>
+        <img src="./../css/Captura de tela 2025-10-01 203945.png" alt="Redes Sociais">
+    </footer>
+
+</body>
+</html>
